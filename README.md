@@ -36,7 +36,7 @@ cd qr-scanner/
 ### 3. Run the python file
 
 ```bash
- python scanner.py
+ python scanner.py 
 ```
 
 
